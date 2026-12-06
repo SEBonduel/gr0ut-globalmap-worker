@@ -139,10 +139,11 @@ async function clanGmStats(env) {
   return { wins: st.wins || 0, losses: st.losses || 0, battles: st.battles || 0, elo10: r.elo_10 || 0 };
 }
 
-// --- API publique pour le site vitrine (stats live des 3 clans) --------------
+// --- API publique pour le site vitrine (stats live des 4 clans) --------------
 
 const SITE_CLANS = [
   { id: 500165786, tag: "GR0UT", role: "Clan principal" },
+  { id: 500152818, tag: "GR0WT", role: "Grout Légende" },
   { id: 500135793, tag: "GR0VT", role: "Grout Elite" },
   { id: 500168264, tag: "GR0UF", role: "Grout Family" },
 ];
